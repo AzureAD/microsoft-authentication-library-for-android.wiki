@@ -6,7 +6,7 @@ In order to use MSAL, you'll need an emulator to test with that supports Chrome 
 ## Manual Steps
 
 1. Make sure you're using an emulator with Android 21+.
-2. Install  a Chrome APK from a reputable site. For example, [Chrome Browser](https://www.apkmirror.com/apk/google-inc/chrome/) on [APK Mirror](http://www.apkmirror.com/apk/google-inc/chrome/).  Make sure to pick the right APK for your Android version and emulator architecture. 
+2. Install the latest Chrome APK from a reputable site. For example, [Chrome Browser](https://www.apkmirror.com/apk/google-inc/chrome/) on [APK Mirror](http://www.apkmirror.com/apk/google-inc/chrome/).  Make sure to pick the right APK for your Android version and emulator architecture. 
 3. Drag the APK file to your emulator, this will automatically install the app. Go to the app list, and verify Chrome was installed. 
 
 ## Troubleshooting
