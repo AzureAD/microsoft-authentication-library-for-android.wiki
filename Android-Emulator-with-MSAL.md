@@ -9,6 +9,11 @@ In order to use MSAL, you'll need an emulator to test with that supports Chrome 
 2. Install  a Chrome APK from a reputable site. For example, [Chrome Browser](https://www.apkmirror.com/apk/google-inc/chrome/) on [APK Mirror](http://www.apkmirror.com/apk/google-inc/chrome/).  Make sure to pick the right APK for your Android version and emulator architecture. 
 3. Drag the APK file to your emulator, this will automatically install the app. Go to the app list, and verify Chrome was installed. 
 
+## Troubleshooting
+
+- You may need to disable Hyper-V in some situations and enable HAXM, there's excellent [steps on how to do this](https://docs.microsoft.com/en-us/xamarin/android/get-started/installation/android-emulator/hardware-acceleration?tabs=vswin).  
+- The Android emulator deployments can take quite a long time on certain machines if it's the first time.
+
 ## Help
 
 If the above steps don't work for you or you encounter some trouble, please open a Github issue or post on Stackoverflow. 
