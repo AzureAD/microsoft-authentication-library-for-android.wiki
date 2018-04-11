@@ -1,5 +1,3 @@
-# General
-
 In order to use MSAL, you'll need an emulator to test with that supports Chrome or Chrome custom tabs.  In the main IDEs, this can be accomplished:
 
 - In Visual Studio, use an emulator with Android 25+. 
