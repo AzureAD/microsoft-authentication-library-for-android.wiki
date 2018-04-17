@@ -1,5 +1,3 @@
-##### Logs
-
 MSAL allows apps to generate log messages that can help diagnose issues and provide details into what MSAL is doing.  An app can configure logging with a few lines of code, and have custom control over the level of detail and whether or not Personal Identifiable Information (PII) or Organizational Identifiable Information (OII) is logged. 
 
 #### Enable Logging
