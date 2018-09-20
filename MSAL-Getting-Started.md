@@ -72,7 +72,7 @@ There are two primary methods in MSAL, `acquireToken(...)` and `acquireTokenSile
 
 In the code below, we'll get tokens for the `User.Read` scope of the Microsoft Graph API. 
 
-1. Interactive Request
+#### Interactive Request
 
 ```java
 myApp.acquireToken(this, "User.Read", getAuthInteractiveCallback());
@@ -107,7 +107,7 @@ And the required callback,
     }
 ```
 
-2. Silent Request
+#### Silent Request
 
 Note: You'll want to check if the `getUser()` request has actual users before supplying it to `acquireTokenSilent(...)`. 
 
