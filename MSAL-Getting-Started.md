@@ -1,4 +1,7 @@
 ## Get started
+To get started using MSAL, this article gives a brief overview of the library pattern with simple code samples. While these are functional, it's recommended to use one of the more complete code samples later on in the Wiki or official documentation for real applications. 
+
+To learn more about Microsoft identity platform, checkout the [Microsoft identity platform guide](https://aka.ms/aaddev).  
 
 ### 1. Get the project
 
