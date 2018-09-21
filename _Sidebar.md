@@ -6,7 +6,7 @@
 
 ### Getting help
 - [General Auth help](https://docs.microsoft.com/en-us/azure/active-directory/develop/developer-support-help-options)
-- [MSAL questions, bugs, and issues]()
+- [MSAL questions, bugs, and issues](MSAL-questions,-bugs,-and-issues)
 
 ### News
 - [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-android/releases)
