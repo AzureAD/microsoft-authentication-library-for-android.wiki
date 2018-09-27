@@ -1,10 +1,10 @@
 ## Big idea
 
-MSAL 0.2.0 culminates the goals of the Microsoft identity platform with providing a seamless upgrade path for all apps on ADAL.  It unveils several new features including:
+MSAL 0.2.0 culminates the goals of the Microsoft identity platform with providing a seamless upgrade path for all apps on ADAL.  It unveils several new features and improvements,
 
-- :white_check_mark: Seamless-migration from ADAL
+<p>:white_check_mark: Seamless-migration from ADAL</p>
 
-- :white_check_mark: All browsers (Edge, Chrome, Firefox, or any other browser!)
+- :white_check_mark: All browsers are now supported
 
 - :white_check_mark: In-app WebViews for highly custom experiences
 
