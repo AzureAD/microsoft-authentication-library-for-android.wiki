@@ -17,6 +17,10 @@ If there's specific pieces of content you'd like to see or errors your app has e
 - [General Auth help](https://docs.microsoft.com/en-us/azure/active-directory/develop/developer-support-help-options)
 - [MSAL questions, bugs, and issues](MSAL-questions,-bugs,-and-issues)
 
+### Migrating
+- [ADAL to MSAL](ADAL-to-MSAL-Migration)
+- [MSAL 0.1.n to MSAL 0.2.0](Migrating-from-0.1.n-to-0.2.0)
+
 ### News
 - [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-android/releases)
 - [Roadmap (coming soon)]()
