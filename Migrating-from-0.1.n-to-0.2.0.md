@@ -6,7 +6,7 @@ _We're excited to announce several improvements and new features:_
 
 :white_check_mark: Seamless-migration from ADAL
 
-:white_check_mark: All browsers (Chrome, Edge, Firefox, or any browser available in the Play store!)
+:white_check_mark: Support for all major browsers on Android 
 
 :white_check_mark: In-app WebViews for highly custom experiences
 
