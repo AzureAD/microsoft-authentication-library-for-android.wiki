@@ -2,17 +2,17 @@
 
 MSAL 0.2.0 culminates the goals of the Microsoft identity platform with providing a seamless upgrade path for all apps on ADAL.  It unveils several new features and improvements,
 
-<p>:white_check_mark: Seamless-migration from ADAL</p>
+_:white_check_mark: Seamless-migration from ADAL</p>_
 
-- :white_check_mark: All browsers are now supported
+_:white_check_mark: All browsers are now supported_
 
-- :white_check_mark: In-app WebViews for highly custom experiences
+_:white_check_mark: In-app WebViews for highly custom experiences_
 
-- :white_check_mark: Support for lower versions of Android (19+)
+_:white_check_mark: Support for lower versions of Android (19+)_
 
-- :white_check_mark: Significant improvement to API usability & coherence
+_:white_check_mark: Significant improvement to API usability & coherence_
 
-- :white_check_mark: Dozens of under-the-covers changes 
+_:white_check_mark: Dozens of under-the-covers changes _
 
 This article focuses the steps you'll need to take to adopt the MSAL 0.2.0 and any major changes you and your users may experience. If you want to read more about this release, checkout the announcement. 
 
