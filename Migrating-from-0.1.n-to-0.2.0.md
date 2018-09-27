@@ -1,8 +1,7 @@
 ## Big idea
 
-MSAL 0.2.0 culminates the goals of the Microsoft identity platform with providing a seamless upgrade path for all apps on ADAL.  
+MSAL 0.2.0 culminates the goals of the Microsoft identity platform while providing a seamless upgrade path for all existing apps on ADAL.  
 
-We're excited to announce, 
 
 _:white_check_mark: Seamless-migration from ADAL</p>_
 
