@@ -8,6 +8,10 @@
 - [General Auth help](https://docs.microsoft.com/en-us/azure/active-directory/develop/developer-support-help-options)
 - [MSAL questions, bugs, and issues](MSAL-questions,-bugs,-and-issues)
 
+### Migrating
+- [ADAL to MSAL]()
+- [MSAL 0.1.n to 0.2.0]()
+
 ### News
 - [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-android/releases)
 - [Roadmap (coming soon)]()
