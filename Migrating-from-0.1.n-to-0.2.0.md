@@ -12,8 +12,6 @@ We're excited to announce several improvements and new features:
 
 :white_check_mark: Support for lower versions of Android (19+)
 
-:white_check_mark: Significant improvement to API usability & coherence
-
 :white_check_mark: Dozens of under-the-covers changes
 
 This article focuses the steps you'll need to take to adopt the MSAL 0.2.0 and any major changes you and your users may experience. If you want to read more about this release, checkout the announcement. 
