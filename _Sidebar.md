@@ -9,7 +9,7 @@
 - [MSAL questions, bugs, and issues](MSAL-questions,-bugs,-and-issues)
 
 ### Migrating
-- [ADAL to MSAL]()
+- [ADAL to MSAL](ADAL-to-MSAL-Migration)
 - [MSAL 0.1.n to 0.2.0]()
 
 ### News
