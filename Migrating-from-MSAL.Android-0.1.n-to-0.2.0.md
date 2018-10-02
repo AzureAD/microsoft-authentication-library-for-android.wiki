@@ -1,4 +1,4 @@
-## MSAL 0.2.0
+## MSAL.Android 0.2.0
 
 MSAL 0.2.0 culminates the goals of the Microsoft identity platform while providing a seamless upgrade path for all existing apps on ADAL.  
 
