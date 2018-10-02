@@ -19,7 +19,7 @@ If there's specific pieces of content you'd like to see or errors your app has e
 
 ### Migrating
 - [ADAL to MSAL](ADAL-to-MSAL-Migration)
-- [MSAL 0.1.n to MSAL 0.2.0](Migrating-from-0.1.n-to-0.2.0)
+- [MSAL 0.1.n to MSAL 0.2.0](Migrating-from-MSAL.Android-0.1.n-to-0.2.0)
 
 ### News
 - [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-android/releases)
