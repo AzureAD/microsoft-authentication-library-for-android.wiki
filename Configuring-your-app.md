@@ -47,7 +47,7 @@ MSAL.Android is highly extensible and allows developers to customize several fac
 | client_id      | String | Yes | Your apps Client ID from https://apps.dev.microsoft.com |
 | redirect_uri   | String | Yes | Your apps Redirect URI from https://apps.dev.microsoft.com |
 | authorities | List\<Authority> | No | The list of authorities your app needs |
-| authorization_user_agent | AuthorizationAgent (enum) | No | Read more in the SSO wiki article, Options: Default, Browser, WebView |
+| authorization_user_agent | AuthorizationAgent (enum) | No | Read more in the SSO wiki article, Options: DEFAULT, BROWSER, WEBVIEW |
 | http | HttpConfiguration | No | HTTP configurations like timeout |
 | logging | LoggingConfiguration | No | Level of detail logger captures, Optional configs: pii_enabled (boolean), log_level ([values](https://github.com/AzureAD/microsoft-authentication-library-for-android/blob/dev/msal/src/main/java/com/microsoft/identity/client/Logger.java#L81)) |
 | token_expiration_buffer | int | No | Time-to-expiration when MSAL will refresh your access token | 
@@ -56,6 +56,6 @@ MSAL.Android is highly extensible and allows developers to customize several fac
 
 | Property        | Data Type  | Required | Notes |
 | ------------- |-------------|-------------|-------------|
-| type      | String | Yes | Mirrors the audience or account type your app targets, Options: AAD, B2C, ADFS |
+| type      | String | Yes | Mirrors the audience or account type your app targets, Options: AAD, B2C |
 | audience   | String | No | Only applies to type=AAD, specifies the identity your app targets, mirror your app registration configuration, Options: AzureADandPersonalMicrosoftAccount, PersonalMicrosoftAccount, AzureADMultipleOrgs, or AzureADMyOrg |
 | authority_url | String | Yes/No | Only applies to type=ADFS or type=B2C, indicates the authority url or policy your app should use  |
