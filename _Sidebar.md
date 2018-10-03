@@ -3,6 +3,7 @@
 - [Register your app](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-v2-register-an-app)
 - [Getting Started](MSAL-Getting-Started)
 - [MSAL Code Sample](https://docs.microsoft.com/en-us/azure/active-directory/develop/tutorial-v2-android)
+- [Configuring your app](Configuring-your-app)
 
 ### Getting help
 - [General Auth help](https://docs.microsoft.com/en-us/azure/active-directory/develop/developer-support-help-options)
