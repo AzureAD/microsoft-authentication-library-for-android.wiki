@@ -45,7 +45,8 @@ This change manifests in some SDK changes, specifically:
 MSAL 0.2.n has cleaned up the internal code structure. As a result, there are a few small changes in your app. 
 
 - Apps will need to add the following import: 
-```import com.microsoft.identity.client.exception.*;```
+
+   ```import com.microsoft.identity.client.exception.*;```
 
 - `MSALClientException` is no longer generated from `acquireTokenSilent`, `acquireToken`, `removeAccount`, or `getAccount` calls. All errors now occur at runtime and are generated in the error callback. 
 
