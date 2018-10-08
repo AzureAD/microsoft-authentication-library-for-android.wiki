@@ -4,7 +4,7 @@ MSAL 0.2.0 culminates the goals of the Microsoft identity platform and providing
 
 _We're excited to announce several improvements and new features:_
 
-:white_check_mark: Seamless-migration from ADAL
+:white_check_mark: Seamless-migration from ADAL 1.15.0+
 
 :white_check_mark: Support for all major browsers on Android 
 
