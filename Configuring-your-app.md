@@ -57,5 +57,11 @@ MSAL.Android is highly extensible and allows developers to customize several fac
 | Property        | Data Type  | Required | Notes |
 | ------------- |-------------|-------------|-------------|
 | type      | String | Yes | Mirrors the audience or account type your app targets, Options: AAD, B2C |
-| audience   | String | No | Only applies to type=AAD, specifies the identity your app targets, mirror your app registration configuration, Options: AzureADandPersonalMicrosoftAccount, PersonalMicrosoftAccount, AzureADMultipleOrgs, or AzureADMyOrg |
+| audience   | Object | No | Only applies to type=AAD, specifies the identity your app targets, mirror your app registration configuration|
 | authority_url | String | Yes/No | Only applies to type=B2C, indicates the authority url or policy your app should use  |
+
+### Audience Properties
+| Property        | Data Type  | Required | Notes |
+| ------------- |-------------|-------------|-------------|
+| type      | String | Yes | Indicates the audience your app wants to target, Options: AzureADandPersonalMicrosoftAccount, PersonalMicrosoftAccount, AzureADMultipleOrgs, or AzureADMyOrg |
+| tenant_id   | String | Yes | Required if and only if type=AzureADMyOrg |
