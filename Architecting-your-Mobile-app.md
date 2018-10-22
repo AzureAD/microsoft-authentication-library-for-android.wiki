@@ -1,4 +1,4 @@
-# Architecting your Mobile app
+# Architecting your app
 
 ## Introduction
 
@@ -13,6 +13,12 @@ Before diving into the technical details, there's some key principles we'll keep
 
 The Microsoft Identity platform is built on open standards including OpenId Connect and OAuth2.0.  The architectures discussed will focus on the most commons topologies these protocols support.  Each section will walk through the basic layout, procs and cons of each architecture, and the best practices and links to getting started with that layout.  
 
+## Architectures
+
+* Standalone Mobile app
+* Mobile app + Service
+* Mobile app + Serverless
+
 ### Architecture 0: Standalone Mobile app
 
 No matter what architecture you ultimately pick, the goal is to build a great mobile app that delivers seamless experiences to your users.  The simplest manifestation of this is a standalone mobile app that performs all API requests directly from the user's device.  
@@ -23,7 +29,8 @@ In this architecture, the code running on the device is responsible for everythi
 
 #### Pros + Cons
 
-Pros:
+##### Pros
+
 * Simple to develop and maintain. 
 * Reduces the complexity of handling user data.
     * There are data privacy and regulatory implications when data passes through a service. 
@@ -31,7 +38,8 @@ Pros:
     * User data never needs to leave the device. 
     * User data is more distributed in that it's only being gathered and used on the user's device. 
 
-Cons:
+##### Cons 
+
 * Signficantly more network requests and data over the netwrok
     * Many user's have limited data plans. 
     * Users may be in low-network conditions that make it more difficult to handle large amounts of data being sent to the device. 
@@ -67,4 +75,4 @@ For more help, feel free to create a [Github issue](https://github.com/AzureAD/m
 
 ### Architecture 2: Mobile app + Serverless
 
-## Summary 
+# Summary 
