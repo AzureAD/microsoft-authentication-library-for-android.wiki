@@ -1,17 +1,17 @@
-# Architecting your app
+# Architecting your Mobile app
 
 ## Introduction
 
-Whether you're building a small app for users inside your organization or the next SaaS hit, you'll want to be conscious of how to integrate Identity into your app.  This article will focus on how the various app architectures available in the Microsoft Identity platform when considering ease of development, ability to scale, and speed of operations all while maintaining a strong security posture. 
+Whether you're building a small app for users inside your organization or the next SaaS hit, you'll want to be conscious of how to integrate Identity into your app.  This article will focus on the various app architectures available in the Microsoft identity platform, highlighting ease of development, ability to scale, and speed of operations all while maintaining a strong security posture. 
 
-Before diving into the technical details, there's some key principles we'll keep in mind:
+Before diving into the technical details, there's some key principles to keep in mind:
 * Users expect operations to be quick and convey system status.
-* The quality, speed, and coherence of interactions are critical to user engagement.
-* Operationally speaking, they're generally accompanied by other clients (Web apps, Desktop apps). 
+* The quality, speed, and coherence of interactions are critical to user engagement in Mobile.
+* Operationally speaking, mobile apps are generally accompanied by other clients (Web apps, Desktop apps). 
 
 ## Basics
 
-The Microsoft Identity platform is built on open standards including OpenId Connect and OAuth2.0.  The architectures discussed will focus on the most commons topologies these protocols support.  Each section will walk through the basic layout, procs and cons of each architecture, and the best practices and links to getting started with that layout.  
+The Microsoft identity platform is built on open standards including OpenId Connect and OAuth2.0.  The architectures discussed will focus on the most commons topologies these protocols support.  Each section will walk through the basic layout, procs and cons of each architecture, and the best practices and links to getting started with that layout.  
 
 ## Architectures
 
@@ -23,7 +23,7 @@ The Microsoft Identity platform is built on open standards including OpenId Conn
 
 No matter what architecture you ultimately pick, the goal is to build a great mobile app that delivers seamless experiences to your users.  The simplest manifestation of this is a standalone mobile app that performs all API requests directly from the user's device.  
 
-![standalone](https://user-images.githubusercontent.com/6620414/47323151-73c5da80-d60f-11e8-9ba4-c40f2d807f9e.png)
+![standalone](https://user-images.githubusercontent.com/6620414/47383067-a7a90a80-d6b8-11e8-9c00-a47cd81f19db.png)
 
 In this architecture, the code running on the device is responsible for everything including sign in, calling APIs, aggregating and applying meaning to the data, and presenting experiences to the user. 
 
