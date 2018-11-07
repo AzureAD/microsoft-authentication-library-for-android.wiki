@@ -12,7 +12,7 @@ In the build.gradle,
         mavenCentral()
     }
     dependencies {
-        compile('com.microsoft.identity.client:msal:0.1.+') {
+        compile('com.microsoft.identity.client:msal:0.2.+') {
             // if your app includes android support
             // libraries or GSON in its dependencies
             // uncomment below
