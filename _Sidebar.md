@@ -5,6 +5,9 @@
 - [MSAL Code Sample](https://docs.microsoft.com/en-us/azure/active-directory/develop/tutorial-v2-android)
 - [Configuring your app](Configuring-your-app)
 
+### Advanced Help
+- [Logging](Logging)
+
 ### Getting help
 - [General Auth help](https://docs.microsoft.com/en-us/azure/active-directory/develop/developer-support-help-options)
 - [MSAL questions, bugs, and issues](MSAL-questions,-bugs,-and-issues)
