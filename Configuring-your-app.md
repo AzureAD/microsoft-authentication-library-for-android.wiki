@@ -64,4 +64,4 @@ MSAL.Android is highly extensible and allows developers to customize several fac
 | Property        | Data Type  | Required | Notes |
 | ------------- |-------------|-------------|-------------|
 | type      | String | Yes | Indicates the audience your app wants to target, Options: AzureADandPersonalMicrosoftAccount, PersonalMicrosoftAccount, AzureADMultipleOrgs, or AzureADMyOrg |
-| tenant_id   | String | Yes | Required if and only if type=AzureADMyOrg |
+| tenant_id   | String | Yes | Required if and only if type=AzureADMyOrg. Optional for other type values. |
