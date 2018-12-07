@@ -1,5 +1,3 @@
-# Customizing Browsers & WebViews
-
 ## Basics
 
 In this article we'll explore some of key differences between the different authorization agents MSAL allows your app to use and how to enable them.  Choosing a specific strategy for authorization agents is purely optional and represents additional functionality for apps to customize - most apps will find themselves using MSAL's default. 
