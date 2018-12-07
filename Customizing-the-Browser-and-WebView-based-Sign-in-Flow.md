@@ -1,5 +1,5 @@
 # MSAL Authorization Flow for Android
-When using the MSAL in your Android application, you can choose between browser or webView to launch the login flow.
+When using MSAL in your Android application, you can choose between browser or webView to launch the login flow.
 
 ![login_ux_msal](https://user-images.githubusercontent.com/16140683/49622087-f36bf680-f97c-11e8-9498-4b481100476e.jpg)
 
