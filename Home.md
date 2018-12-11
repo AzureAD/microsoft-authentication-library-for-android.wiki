@@ -3,9 +3,9 @@ The Microsoft Authentication Library (MSAL) for Android is an Auth SDK that can 
 This platform allows you to easily target several identities including Azure AD (Work and School accounts), Microsoft account (Outlook.com, hotmail.com, and several others), or Azure AD B2C (Social and Local accounts). 
 Your app will then have access to the entire set of Microsoft cloud APIs including the Microsoft Graph, Office 365, Azure, and any API you want to protect.  
 
-The wiki is intended to document common patterns, error handling & debugging best practices, extra library functionality (e.g. logging, telemetry), and any active bugs or common issues with known mitigations. If you're looking for more help getting started with Azure AD, Microsoft Accounts, or Azure AD B2C, checkout the full [Microsoft identity platform docs](https://aka.ms/aaddev). If you're looking for more info about the Microsoft Graph API, checkout the [Microsoft Graph docs](https://graph.microsoft.io).
+The wiki is intended to document common patterns, error handling & debugging best practices, extra library functionality (e.g. logging, telemetry), and any active bugs or common issues with known mitigations. If you're looking for more help getting started with Azure AD, Microsoft Accounts, or Azure AD B2C, check out the full [Microsoft identity platform docs](https://aka.ms/aaddev). If you're looking for more info about the Microsoft Graph API, check out the [Microsoft Graph docs](https://graph.microsoft.io).
 
-If there's specific pieces of content you'd like to see or errors your app has encountered, create a [Github issue](https://github.com/AzureAD/microsoft-authentication-library-for-android/issues) letting us know! 
+If there are specific pieces of content you'd like to see or errors your app has encountered, create a [Github issue](https://github.com/AzureAD/microsoft-authentication-library-for-android/issues) letting us know! 
 
 ### Getting started with MSAL
 - [Home](https://github.com/AzureAD/microsoft-authentication-library-for-android/wiki)
@@ -23,7 +23,7 @@ If there's specific pieces of content you'd like to see or errors your app has e
 
 ### Migrating
 - [ADAL to MSAL.Android](ADAL-to-MSAL-Migration)
-- [MSAL.Android 0.1.n to 0.2.0](Migrating-from-MSAL.Android-0.1.n-to-0.2.0)
+- [MSAL.Android 0.1.n to 0.2.0](Migrating-from-MSAL.Android-0.1.x-to-0.2.0)
 
 ### News
 - [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-android/releases)
