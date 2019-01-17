@@ -58,7 +58,8 @@ MSAL.Android is highly extensible and allows developers to customize several fac
 | ------------- |-------------|-------------|-------------|
 | type      | String | Yes | Mirrors the audience or account type your app targets, Options: AAD, B2C |
 | audience   | Object | No | Only applies to type=AAD, specifies the identity your app targets, mirror your app registration configuration|
-| authority_url | String | Yes/No | Only applies to type=B2C, indicates the authority url or policy your app should use  |
+| authority_url | String | Yes | Required if and only if type=B2C, indicates the authority url or policy your app should use  |
+| default | boolean | Yes | If one or more authority is specified, a single default=true is required.  |
 
 ### Audience Properties
 | Property        | Data Type  | Required | Notes |
