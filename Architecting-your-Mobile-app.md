@@ -40,7 +40,7 @@ In this architecture, the code running on the device is responsible for everythi
 
 ##### Cons 
 
-* Signficantly more network requests and data over the network.
+* Significantly more network requests and data over the network.
     * Many user's have limited data plans. 
     * Users may be in low-network conditions that make it more difficult to handle large amounts of data being sent to the device. 
 * Reduces the capability for telemetry and diagnostics of user behavior. 
