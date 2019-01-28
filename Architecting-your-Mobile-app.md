@@ -135,6 +135,17 @@ In addition to what MSAL does automatically, an app may also consider the follow
 
 #### Getting started with a Mobile app + Service
 
+The [MSAL.Android getting started sample](https://github.com/Azure-Samples/active-directory-android-native-v2) uses a standalone Mobile app architecture but can be easily modified to call your own service. 
+
+To do so, you'll need to:
+1. Register your service app and expose a set of scopes / permissions. 
+2. Change this app's code to request those scopes. 
+3. Begin sending your access tokens to your new service. 
+
+For help building a service, checkout the [Node.js Web API Quickstart](https://github.com/Azure-Samples/active-directory-javascript-nodejs-webapi-v2).
+
+For more help, feel free to create a [Github issue](https://github.com/AzureAD/microsoft-authentication-library-for-android/issues) or post on [StackOverflow with tag `azure-active-directory`](https://stackoverflow.com/questions/ask). 
+
 ### Architecture 2: Mobile app + Serverless
 
-# Summary 
+Coming soon. Need it now? Let us know!
