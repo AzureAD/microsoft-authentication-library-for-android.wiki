@@ -7,6 +7,7 @@
 
 ### Advanced Help
 - [Architecting your Mobile app](https://github.com/AzureAD/microsoft-authentication-library-for-android/wiki/Architecting-your-Mobile-app)
+- [Customizing Browsers & WebViews](https://github.com/AzureAD/microsoft-authentication-library-for-android/wiki/Customizing-Browsers-&-WebViews) 
 - [Logging](Logging)
 
 ### Getting help
