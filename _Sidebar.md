@@ -6,6 +6,7 @@
 - [Configuring your app](Configuring-your-app)
 
 ### Advanced Help
+- [Architecting your Mobile app](https://github.com/AzureAD/microsoft-authentication-library-for-android/wiki/Architecting-your-Mobile-app)
 - [Logging](Logging)
 
 ### Getting help
