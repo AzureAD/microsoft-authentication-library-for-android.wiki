@@ -50,7 +50,6 @@ MSAL.Android is highly extensible and allows developers to customize several fac
 | authorization_user_agent | AuthorizationAgent (enum) | No | Read more in the SSO wiki article, Options: DEFAULT, BROWSER, WEBVIEW |
 | http | HttpConfiguration | No | HTTP configurations like timeout |
 | logging | LoggingConfiguration | No | Level of detail logger captures, Optional configs: pii_enabled (boolean), log_level ([values](https://github.com/AzureAD/microsoft-authentication-library-for-android/blob/dev/msal/src/main/java/com/microsoft/identity/client/Logger.java#L81)) |
-| token_expiration_buffer | int | No | Time-to-expiration when MSAL will refresh your access token | 
 
 ### Authority Properties
 
