@@ -57,7 +57,7 @@ In addition to what MSAL does automatically, an app may also consider the follow
     * Use MSAL to get an Access Token right before you make an API call. 
     * Do not look inside the Access token in your client app, these can change at any time.
         * If you need information about the user, you can perform a request to [Microsoft Graph /me](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/users). 
-    * Always attempt `acquireTokenSilent(...)` requests before `acquireTokenInteractive(...)`. 
+    * Always attempt `acquireTokenSilent(...)` requests before `acquireToken(...)`. 
 * Network requests
     * Research the API you're requesting data from and handle all error conditions.
         * Most Microsoft APIs support and may throw HTTP 400, 401, 403, and 429.  
@@ -84,7 +84,7 @@ In this architecture, your Mobile app is responsible for signing in the user and
 ##### Pros
 
 * Easily extensible to other clients you may build (more platforms, web app, other services).
-    * Forcing function to define shared data model for requests, ensuring some amount of cosnistency across experiences. 
+    * Forcing function to define shared data model for requests, ensuring some amount of consistency across experiences. 
 * Minimizes network requests and data passing to your user's device. 
 * Allows for more computationally intensive operations on data.
     * These operations can be distributed across a micro-service architecture.
@@ -111,7 +111,7 @@ In addition to what MSAL does automatically, an app may also consider the follow
     * Use MSAL to get an Access Token right before you make an API call. 
     * Do not look inside the Access token in your client app, these can change at any time.
         * If you need information about the user, you can perform a request to [Microsoft Graph /me](https://developer.microsoft.com/en-us/graph/docs/api-reference/v1.0/resources/users). 
-    * Always attempt `acquireTokenSilent(...)` requests before `acquireTokenInteractive(...)`. 
+    * Always attempt `acquireTokenSilent(...)` requests before `acquireToken(...)`. 
 * MSAL + Identity (Service)
     * Use MSAL to perform On-behalf-of requests.
     * Do not look inside the Access token intended for downstream APIs, these can change at any time. 
