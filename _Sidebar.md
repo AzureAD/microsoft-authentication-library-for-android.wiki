@@ -20,7 +20,7 @@
 
 ### News
 - [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-android/releases)
-- [Roadmap (coming soon)](Roadmao)
+- [Roadmap (coming soon)](Roadmap)
 
 ### Other resources
 - [Javadocs](http://javadoc.io/doc/com.microsoft.identity.client/msal/)
