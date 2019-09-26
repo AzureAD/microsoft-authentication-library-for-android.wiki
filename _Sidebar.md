@@ -1,26 +1,21 @@
 ### Getting started with MSAL
 - [Home](https://github.com/AzureAD/microsoft-authentication-library-for-android/wiki)
-- [Register your app](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-v2-register-an-app)
-- [Getting Started](MSAL-Getting-Started)
-- [MSAL Code Sample](https://docs.microsoft.com/en-us/azure/active-directory/develop/tutorial-v2-android)
-- [Configuring your app](Configuring-your-app)
-
-### Advanced Help
-- [Architecting your Mobile app](https://github.com/AzureAD/microsoft-authentication-library-for-android/wiki/Architecting-your-Mobile-app)
-- [Customizing Browsers & WebViews](https://github.com/AzureAD/microsoft-authentication-library-for-android/wiki/Customizing-Browsers-&-WebViews) 
-- [Logging](Logging)
+- [Register your app](https://docs.microsoft.com/azure/active-directory/develop/quickstart-v2-register-an-app)
+- [MSAL Code Samples](MSAL-Code-Samples)
 
 ### Getting help
-- [General Auth help](https://docs.microsoft.com/en-us/azure/active-directory/develop/developer-support-help-options)
+- [Learn More](https://docs.microsoft.com/azure/active-directory/develop/v2-overview)
+- [General Auth help](https://docs.microsoft.com/azure/active-directory/develop/developer-support-help-options)
 - [MSAL questions, bugs, and issues](MSAL-questions,-bugs,-and-issues)
+- [FAQ](MSAL-FAQ) 
+- [Contributing](MSAL-Contributing) 
 
 ### Migrating
-- [ADAL to MSAL.Android](ADAL-to-MSAL-Migration)
-- [MSAL.Android 0.1.n to 0.2.0](Migrating-from-MSAL.Android-0.1.n-to-0.2.0)
+- [MSAL 0.3.2 to MSAL 1.0.0](MSAL-migration-guide) 
 
 ### News
 - [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-android/releases)
-- [Roadmap (coming soon)](Roadmap)
+- [Roadmap](Roadmap)
 
 ### Other resources
 - [Javadocs](http://javadoc.io/doc/com.microsoft.identity.client/msal/)
