@@ -13,8 +13,6 @@ MSAL uses a submodule for a "common" library shared by MSAL, ADAL and the Micros
 ```cmd
 git clone --recurse-submodules https://github.com/AzureAD/microsoft-authentication-library-for-android.git
 cd msal
-git submodule init
-git submodule update
 ```
 
 ### MSAL Flavors
