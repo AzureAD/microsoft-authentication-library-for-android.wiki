@@ -41,6 +41,25 @@ productFlavors {
 }
 ```
 
+### Flavor Dependencies
+
+MSAL relies on a common library which is shared by MSAL, ADAL and the auth broker for Android.  We're still in the midst of publishing our snapshot and release candidate builds to maven.  In the meantime you'll want to comment out the depedencies for the "dist" and "snapshot" flavors.  These are currently not public.  This document will be updated once they are available on Maven.  Expected in October 2019.
+
+```gradle
+
+    localApi(project(":common")) {
+        transitive = false
+    }
+/*
+    snapshotApi(group: 'com.microsoft.identity', name: 'common', version: '1.0.0-RC6', changing: true)
+
+    distApi("com.microsoft.identity:common:1.0.0-RC6") {
+        transitive = false
+    }
+*/
+```
+
+
 ### Build
 
 ```cmd
