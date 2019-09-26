@@ -16,20 +16,20 @@ If there are specific pieces of content you'd like to see or errors your app has
 - [MSAL Code Samples](MSAL-Code-Samples)
 - [Configuring your app](Configuring-your-app)
 
-### Advanced Help
+### Migrating
+- [ADAL to MSAL.Android](ADAL-to-MSAL-Migration)
+- [MSAL 0.3.2 to MSAL 1.0.0](MSAL-migration-guide-0.3.2-1.0.0) 
+
+### Advanced Features
 - [Customizing Browsers & WebViews](https://github.com/AzureAD/microsoft-authentication-library-for-android/wiki/Customizing-Browsers-&-WebViews) 
 - [Logging](Logging)
 
-### Getting help
+### Help and Contributing 
 - [MSAL questions, bugs, and issues](MSAL-questions,-bugs,-and-issues)
 - [FAQ](MSAL-FAQ) 
 - [Contributing](MSAL-Contributing) 
 - [Learn More](https://docs.microsoft.com/azure/active-directory/develop/v2-overview)
 - [General Auth help](https://docs.microsoft.com/azure/active-directory/develop/developer-support-help-options)
-
-### Migrating
-- [ADAL to MSAL.Android](ADAL-to-MSAL-Migration)
-- [MSAL 0.3.2 to MSAL 1.0.0](MSAL-migration-guide-0.3.2-1.0.0) 
 
 ### News
 - [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-android/releases)
