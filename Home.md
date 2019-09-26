@@ -12,7 +12,7 @@ If there are specific pieces of content you'd like to see or errors your app has
 ### Getting started with MSAL
 - [Register your app](https://aka.ms/AppRegistrationsPreview)
 - [Quickstart](https://docs.microsoft.com/azure/active-directory/develop/quickstart-v2-android)
-- [Tutorial](https://docs.microsoft.com/azure/active-directory/develop/tutorial-v2-android
+- [Tutorial](https://docs.microsoft.com/azure/active-directory/develop/tutorial-v2-android)
 - [MSAL Code Samples](MSAL-Code-Samples)
 - [Configuring your app](Configuring-your-app)
 
