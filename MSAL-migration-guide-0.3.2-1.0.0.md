@@ -32,8 +32,22 @@ The UIBehavior enum was renamed to "prompt" to more accurately associated the pa
 
 ## AcquireTokenParameters & AcquireTokenSilentParameters
 
-Parameter objects with builders have been added to simplify the use of acquireToken, acquireTokenSilent and other methods.  These functions allow many parameters and we've chosen to require their usage rather than simply continuing adding additional overloads to existing methods.
+Parameter objects with builders have been added to simplify the use of acquireToken, acquireTokenSilent.  These methods allow many parameters and we've chosen to require the usage of parameter objects rather than simply continuing adding additional overloads to existing methods.
 
 ## More complete application configuration for MSAL
+
+A complete reference for the MSAL configuration json is found here: [MSAL Android Configuration](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-configuration)
+
+## Additional Exceptions
+
+MSAL 1.0 introduced a few new important exceptions including: MsalDeclinedScopeException - Returned when you requested a scope but did not receive it for the current account.  For example: This can happen when requesting an "organizational" scope from Microsoft Graph when using a Microsoft account (live id).  
+
+For a complete list of MsalException please refer to: [MSAL Android Exceptions](https://docs.microsoft.com/en-us/azure/active-directory/develop/migrate-android-adal-msal#migrate-to-the-new-exceptions)
+
+A new type of MsalClientException was also introduced in MSAL 1.0 to provide an indication when communication with the 
+authentication broker on the device is currently failing.  MsalClientException.BROKER_BIND_FAILURE.  More information on this specific error code can be found [here.](https://docs.microsoft.com/en-us/azure/active-directory/develop/brokered-auth#broker-related-exceptions)
+
+
+
 
 
