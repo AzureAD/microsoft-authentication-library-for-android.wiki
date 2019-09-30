@@ -14,15 +14,19 @@ If there are specific pieces of content you'd like to see or errors your app has
 - [Quickstart](https://docs.microsoft.com/azure/active-directory/develop/quickstart-v2-android)
 - [Tutorial](https://docs.microsoft.com/azure/active-directory/develop/tutorial-v2-android)
 - [MSAL Code Samples](MSAL-Code-Samples)
-- [Configuring your app](Configuring-your-app)
+- [Configuring your app](https://docs.microsoft.com/azure/active-directory/develop/msal-configuration)
 
 ### Migrating
-- [ADAL to MSAL.Android](ADAL-to-MSAL-Migration)
+- [ADAL to MSAL.Android](https://docs.microsoft.com/azure/active-directory/develop/migrate-android-adal-msal)
 - [MSAL 0.3.2 to MSAL 1.0.0](MSAL-migration-guide-0.3.2-1.0.0) 
 
 ### Advanced Features
-- [Customizing Browsers & WebViews](https://github.com/AzureAD/microsoft-authentication-library-for-android/wiki/Customizing-Browsers-&-WebViews) 
-- [Logging](Logging)
+- [SSO with custom Browsers & WebViews](https://docs.microsoft.com/azure/active-directory/develop/authorization-agents)
+- [B2C Accounts](https://docs.microsoft.com/azure/active-directory/develop/msal-andoid-b2c)
+- [IAccounts and access to claims](https://docs.microsoft.com/azure/active-directory/develop/accounts-overview)
+- [Brokered Auth](https://docs.microsoft.com/azure/active-directory/develop/brokered-auth)
+- [Single and Multi Account Mode](https://docs.microsoft.com/azure/active-directory/develop/single-multi-account)
+- [Logging](https://docs.microsoft.com/azure/active-directory/develop/msal-logging)
 
 ### Help and Contributing 
 - [MSAL questions, bugs, and issues](MSAL-questions,-bugs,-and-issues)
