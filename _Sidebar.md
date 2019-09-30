@@ -11,7 +11,7 @@
 
 ### Migrating
 - [ADAL to MSAL.Android](ADAL-to-MSAL-Migration)
-- [MSAL 0.3.2 to MSAL 1.0.0](MSAL-migration-guide-0.3.2-1.0.0) 
+- [MSAL 0.3.2 to MSAL 1.0.0](MSAL-migration-guide-0.3.2-to-1.0.0) 
 
 ### News
 - [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-android/releases)
