@@ -10,7 +10,7 @@
 - [General Auth help](https://docs.microsoft.com/azure/active-directory/develop/developer-support-help-options)
 
 ### Migrating
-- [ADAL to MSAL.Android](ADAL-to-MSAL-Migration)
+- [ADAL to MSAL.Android](https://docs.microsoft.com/azure/active-directory/develop/migrate-android-adal-msal)
 - [MSAL 0.3.2 to MSAL 1.0.0](MSAL-migration-guide-0.3.2-to-1.0.0) 
 
 ### News
