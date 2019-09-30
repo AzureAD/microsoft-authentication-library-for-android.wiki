@@ -22,7 +22,7 @@ If there are specific pieces of content you'd like to see or errors your app has
 
 ### Advanced Features
 - [SSO with custom Browsers & WebViews](https://docs.microsoft.com/azure/active-directory/develop/authorization-agents)
-- [B2C Accounts](https://docs.microsoft.com/azure/active-directory/develop/msal-andoid-b2c)
+- [B2C Accounts](https://docs.microsoft.com/azure/active-directory/develop/msal-android-b2c)
 - [IAccounts and access to claims](https://docs.microsoft.com/azure/active-directory/develop/accounts-overview)
 - [Brokered Auth](https://docs.microsoft.com/azure/active-directory/develop/brokered-auth)
 - [Single and Multi Account Mode](https://docs.microsoft.com/azure/active-directory/develop/single-multi-account)
