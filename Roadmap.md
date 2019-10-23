@@ -1,3 +1,3 @@
 Date | Release | Blog post| Main features
 ------| ------- | ---------| ---------
-09/30/19 | [MSAL 1.0.0](https://github.com/AzureAD/microsoft-authentication-library-for-android/releases/tag/v1.0.0)| | General Availability of MSAL 
+09/30/19 | [MSAL 1.0.0](https://github.com/AzureAD/microsoft-authentication-library-for-android/releases/tag/v1.0.0)|[MSAL for Android, iOS, and MacOS Generally Available](https://developer.microsoft.com/identity/blogs/microsoft-authentication-libraries-for-android-ios-and-macos-are-now-generally-available/)| General Availability of MSAL 
