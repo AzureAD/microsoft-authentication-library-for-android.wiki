@@ -20,7 +20,7 @@ MSAL is configured to use brokered authentication by default.  In order for this
                     android:path="/1wIqXSqBj7w+h11ZifsnqwgyKrY="/>
 ```
 
-3.  You msal configuration file requires something a bit different.  It requires that the signature value be url encoded in addition to having already been base64 encoded.  Here is any example:
+3.  You msal configuration file requires something a bit different.  It requires that the signature value be url encoded in addition to having already been base64 encoded.  Here is an example:
 
 ```javascript
 //NOTE that the signature part of the uri has been url encoded.  In this example.  The "+" character and the "=" character are affected.
