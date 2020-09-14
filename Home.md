@@ -30,6 +30,7 @@ If there are specific pieces of content you'd like to see or errors your app has
 
 ### Help and Contributing 
 - [MSAL questions, bugs, and issues](MSAL-questions,-bugs,-and-issues)
+- [Redirect URI, `IntentFilter` Troubleshooting]()
 - [FAQ](MSAL-FAQ) 
 - [Contributing](MSAL-Contributing) 
 - [Learn More](https://docs.microsoft.com/azure/active-directory/develop/v2-overview)
