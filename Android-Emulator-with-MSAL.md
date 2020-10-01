@@ -13,6 +13,7 @@ In order to use MSAL, you'll need an emulator to test with that supports Chrome 
 
 - You may need to disable Hyper-V in some situations and enable HAXM, there's excellent [steps on how to do this](https://docs.microsoft.com/en-us/xamarin/android/get-started/installation/android-emulator/hardware-acceleration?tabs=vswin).  
 - The Android emulator deployments can take quite a long time on certain machines if it's the first time.
+- Known issue: Some Android emulator instances running on Windows 10 intermittently fail with `java.io.EOFException`. Suggested workaround is to use a physical device and/or an emulator hosted in another operating environment. [Link to issue](https://github.com/square/okhttp/issues/1517).
 
 ## Help
 
