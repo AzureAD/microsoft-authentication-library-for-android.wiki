@@ -8,6 +8,7 @@
 - [Contributing](MSAL-Contributing) 
 - [Learn More](https://docs.microsoft.com/azure/active-directory/develop/v2-overview)
 - [General Auth help](https://docs.microsoft.com/azure/active-directory/develop/developer-support-help-options)
+- [Troubleshooting SSL Certificate Issues with ADFS](https://github.com/AzureAD/azure-activedirectory-library-for-android/wiki/SSL-Certificate-Validation-with-ADFS)
 
 ### Migrating
 - [ADAL to MSAL.Android](https://docs.microsoft.com/azure/active-directory/develop/migrate-android-adal-msal)
