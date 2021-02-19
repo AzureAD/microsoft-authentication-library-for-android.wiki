@@ -28,7 +28,8 @@ If there are specific pieces of content you'd like to see or errors your app has
 - [Single and Multi Account Mode](https://docs.microsoft.com/azure/active-directory/develop/single-multi-account)
 - [Logging](https://docs.microsoft.com/azure/active-directory/develop/msal-logging)
 
-### Help and Contributing 
+### Help and Contributing
+- [Error Handling in MSAL-Android](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-android-handling-exceptions)
 - [MSAL questions, bugs, and issues](MSAL-questions,-bugs,-and-issues)
 - [Redirect URI, `IntentFilter` Troubleshooting](https://github.com/AzureAD/microsoft-authentication-library-for-android/wiki/Troubleshooting-Redirect-URI,-IntentFilter-Issues)
 - [FAQ](MSAL-FAQ)
