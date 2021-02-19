@@ -3,6 +3,7 @@
 - [MSAL Code Samples](MSAL-Code-Samples)
 
 ### Help and Contributing
+- [Error Handling in MSAL-Android](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-android-handling-exceptions)
 - [MSAL questions, bugs, and issues](MSAL-questions,-bugs,-and-issues)
 - [FAQ](MSAL-FAQ) 
 - [Contributing](MSAL-Contributing) 
