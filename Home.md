@@ -26,7 +26,7 @@ If there are specific pieces of content you'd like to see or errors your app has
 - [IAccounts and access to claims](https://docs.microsoft.com/azure/active-directory/develop/accounts-overview)
 - [Brokered Auth](https://docs.microsoft.com/azure/active-directory/develop/brokered-auth)
 - [Single and Multi Account Mode](https://docs.microsoft.com/azure/active-directory/develop/single-multi-account)
-- [Logging](https://docs.microsoft.com/azure/active-directory/develop/msal-logging)
+- [Logging](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-logging-android)
 
 ### Help and Contributing
 - [Error Handling in MSAL-Android](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-android-handling-exceptions)
