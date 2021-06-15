@@ -8,6 +8,20 @@ If you can reproducing the issue in-house, it would be ideal to turn on _VERBOSE
 Logger.getInstance().setLogLevel(LogLevel.VERBOSE);
 ```
 
+You can also set this in your configuration file.
+
+```
+{
+  "client_id" : [YOUR_CLIENT_ID],
+  "authorization_user_agent" : "DEFAULT",
+  "redirect_uri" : [YOUR_REDIRECT_URI],
+  "authorities" : [YOUR_AUTHORITIES]
+  "logging": {
+    "log_level": "verbose"
+  }
+}
+```
+
 ### 2. Reproduce the issue
    - If possible, 
       - Reproduce the issue _from a fresh install_
