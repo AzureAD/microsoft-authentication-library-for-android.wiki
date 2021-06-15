@@ -27,7 +27,7 @@ You can also set this in your configuration file.
       - If possible, uninstall everything, re-install everything, and reproduce the issue from scratch.
       - Reproduce the issue in one go.
       - Collect logs right away. 
-   - If you cannot reproduce the issue in-house, please specify the timestamp and/or correlation ID, so that we can pinpoint the issue.
+   - If you cannot reproduce the issue in-house, please specify the (estimated) timestamp and/or correlation ID, so that we can pinpoint the issue.
 
 ### 3. Upload logs and the information regarding the issue.
 1. Details about your scenario - what you're trying to achieve.
