@@ -31,7 +31,7 @@ You can also set this in your configuration file.
 
 ### 3. Upload logs and the information regarding the issue.
 1. Details about your scenario - what you're trying to achieve.
-2. The steps to reproduce the behavior.
+2. The steps to reproduce the issue.
 3. Version of ADAL/MSAL you're currently using. 
 4. MSAL logs
 5. Authenticator/Company Portal Logs (if installed). 
