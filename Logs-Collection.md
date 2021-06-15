@@ -1,0 +1,19 @@
+In order for us to be able to effectively debug your issues, please follow the steps below
+
+### 1. Set up MSAL logs collection
+Please follow the steps [here](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-logging-android)
+
+If you can reproducing the issue in-house, it would be ideal to turn on _VERBOSE_ logging, by calling.
+```Java
+Logger.getInstance().setLogLevel(LogLevel.VERBOSE);
+```
+
+### 2. If possible, reproduce the issue _from a fresh install_, and collect logs right away. 
+This will make it much easier for us to pinpoint anomalies.
+
+### 3. Upload logs and the information regarding the issue.
+1. Details about your scenario - what you're trying to achieve.
+2. The steps to reproduce the behavior.
+3. Version of ADAL/MSAL you're currently using. 
+4. MSAL logs
+5. Authenticator/Company Portal Logs (if installed). This can be uploaded via the apps' help/support pages.
