@@ -13,7 +13,7 @@ Logger.getInstance().setLogLevel(LogLevel.VERBOSE);
       - Reproduce the issue _from a fresh install_
       - Reproduce the issue in one go.
       - Collect logs right away. 
-   - This will make it _much_ easier for us to pinpoint anomalies.
+   - If you cannot reproduce the issue in house, please specify the timestamp and/or correlation ID, so that we can pinpoint the issue.
 
 ### 3. Upload logs and the information regarding the issue.
 1. Details about your scenario - what you're trying to achieve.
