@@ -37,3 +37,4 @@ You can also set this in your configuration file.
 5. Authenticator/Company Portal Logs (if installed). 
    - This can be uploaded via the apps' _**Help/Support**_ pages. 
    - You will be provided a set of _correlation ID_ after uploading the logs. Please forward those IDs to us.
+   - [Create a PowerLift Incident in MS Authenticator and Company Portal?](https://stackoverflow.microsoft.com/questions/148465)
