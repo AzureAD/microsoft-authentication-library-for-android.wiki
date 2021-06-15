@@ -24,7 +24,7 @@ You can also set this in your configuration file.
 
 ### 2. Reproduce the issue
    - If you can reproduce the issue, 
-      - Reproduce the issue _from a fresh install_
+      - Reproduce the issue _from a fresh installation_
       - Reproduce the issue in one go.
       - Collect logs right away. 
    - If you cannot reproduce the issue in-house, please specify the timestamp and/or correlation ID, so that we can pinpoint the issue.
