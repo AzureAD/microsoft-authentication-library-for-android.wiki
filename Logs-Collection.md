@@ -1,7 +1,7 @@
 In order for us to be able to effectively debug your issues, please follow the steps below
 
 ### 1. Set up MSAL logs collection
-Please follow the steps [here](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-logging-android)
+Please follow the steps [here](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-logging-android) to hook up your logger. If possible, please print this to a separate file (as opposed to printing to logcat).
 
 If you can reproducing the issue in-house, it would be ideal to turn on _VERBOSE_ logging, by calling.
 ```Java
