@@ -17,5 +17,5 @@ This will make it much easier for us to pinpoint anomalies.
 3. Version of ADAL/MSAL you're currently using. 
 4. MSAL logs
 5. Authenticator/Company Portal Logs (if installed). 
-   - This can be uploaded via the apps' help/support pages. 
+   - This can be uploaded via the apps' _**Help/Support**_ pages. 
    - You will be provided a set of _correlation ID_ after uploading the logs. Please forward those IDs to us.
