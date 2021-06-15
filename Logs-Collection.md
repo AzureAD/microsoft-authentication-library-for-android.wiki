@@ -23,7 +23,7 @@ You can also set this in your configuration file.
 ```
 
 ### 2. Reproduce the issue
-   - If possible, 
+   - If you can reproduce the issue, 
       - Reproduce the issue _from a fresh install_
       - Reproduce the issue in one go.
       - Collect logs right away. 
