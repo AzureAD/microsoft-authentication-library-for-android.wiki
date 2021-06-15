@@ -8,8 +8,12 @@ If you can reproducing the issue in-house, it would be ideal to turn on _VERBOSE
 Logger.getInstance().setLogLevel(LogLevel.VERBOSE);
 ```
 
-### 2. If possible, reproduce the issue _from a fresh install_, and collect logs right away. 
-This will make it much easier for us to pinpoint anomalies.
+### 2. Reproduce the issue
+   - If possible, 
+      - Reproduce the issue _from a fresh install_
+      - Reproduce the issue in one go.
+      - Collect logs right away. 
+   - This will make it _much_ easier for us to pinpoint anomalies.
 
 ### 3. Upload logs and the information regarding the issue.
 1. Details about your scenario - what you're trying to achieve.
