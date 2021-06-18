@@ -3,13 +3,7 @@ In order for us to be able to effectively debug your issues, please follow the s
 ### 1. Set up MSAL logs collection
 Please follow the steps [here](https://github.com/AzureAD/microsoft-authentication-library-for-android/wiki/Logging) to hook up your logger. If possible, please print this to a separate file (as opposed to printing to logcat).
 
-If you can reproducing the issue in-house, it would be ideal to turn on _VERBOSE_ logging, by calling the following method _**AFTER**_ initializing PublicClientApplication.
-```Java
-Logger.getInstance().setLogLevel(LogLevel.VERBOSE);
-```
-
-
-You can also set this in your configuration file.
+If you can reproducing the issue in-house, it would be ideal to turn on _VERBOSE_ logging, by setting the log_level property in your configuration file:
 
 ```
 {
@@ -21,6 +15,12 @@ You can also set this in your configuration file.
     "log_level": "verbose"
   }
 }
+```
+
+You can also do this by calling the following method _**AFTER**_ initializing PublicClientApplication.  It's critical that it happens after the initialization, or it will be overwritten by the configuration initialization.
+
+```Java
+Logger.getInstance().setLogLevel(LogLevel.VERBOSE);
 ```
 
 ### 2. Reproduce the issue
