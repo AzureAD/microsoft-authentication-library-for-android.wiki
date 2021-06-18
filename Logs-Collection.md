@@ -34,8 +34,8 @@ Logger.getInstance().setLogLevel(LogLevel.VERBOSE);
 1. Details about your scenario - what you're trying to achieve.
 2. The steps to reproduce the issue.
 3. Version of ADAL/MSAL you're currently using. 
-4. Your MSAL configuration.
-5. MSAL logs
+4. Your MSAL configuration file.
+5. MSAL logs.
 6. Authenticator/Company Portal Logs (if installed). 
    - This can be uploaded via the apps' _**Help/Support**_ pages. 
    - You will be provided a set of _correlation ID_ after uploading the logs. Please forward those IDs to us.
