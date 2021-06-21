@@ -36,7 +36,7 @@ Logger.getInstance().setLogLevel(LogLevel.VERBOSE);
 3. Version of ADAL/MSAL you're currently using. 
 4. Your MSAL configuration file.
 5. MSAL logs.
-6. Authenticator/Company Portal Logs (if installed). 
+6. Company Portal AND Authenticator Logs (if installed). 
    - This can be uploaded via the apps' _**Help/Support**_ pages. 
    - You will be provided a set of _correlation ID_ after uploading the logs. Please forward those IDs to us.
    - [Create a PowerLift Incident in MS Authenticator and Company Portal?](https://stackoverflow.microsoft.com/questions/148465)
