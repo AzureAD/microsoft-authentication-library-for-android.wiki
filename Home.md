@@ -19,6 +19,7 @@ If there are specific pieces of content you'd like to see or errors your app has
 ### Migrating
 - [ADAL to MSAL for Android](https://docs.microsoft.com/azure/active-directory/develop/migrate-android-adal-msal)
 - [MSAL 0.3.2 to MSAL 1.0.0](MSAL-migration-guide-0.3.2-1.0.0) 
+- [Migrate to Using TokenParameters Subclasses](TokenParameters-subclasses-migration)
 
 ### Advanced Features
 - [SSO with custom Browsers & WebViews](https://docs.microsoft.com/azure/active-directory/develop/authorization-agents)
