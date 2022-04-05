@@ -157,6 +157,8 @@ void signIn(@NonNull final SignInParameters signInParameters);
 void signInAgain(@NonNull final SignInParameters signInParameters);
 ```
 
+## `IMultipleAccountPublicClientApplication`
+
 ```java
 /**
  * Acquire token interactively, will pop-up webUI. Interactive flow will skip the cache lookup.
@@ -184,6 +186,8 @@ IAuthenticationResult acquireTokenSilent(@NonNull final AcquireTokenSilentParame
  */
 void acquireTokenSilentAsync(@NonNull final AcquireTokenSilentParameters acquireTokenSilentParameters);
 ```
+
+## `IPublicClientApplication`
 
 ```java
 /**
