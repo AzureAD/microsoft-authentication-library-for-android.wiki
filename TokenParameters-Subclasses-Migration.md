@@ -26,10 +26,10 @@ The `builder()` class for the new `SignInParameters` allows user to add 5 parame
  *              If no argument is supplied the default behavior will be used (default is SELECT_ACCOUNT).
  */
 final SignInParameters signInParameters = SignInParameters.builder()
-                        .withActivity()
-                        .withLoginHint()
-                        .withScope()
-                        .withScopes()
+                        .withActivity(ACTIVITY)
+                        .withLoginHint(LOGINHINT)
+                        .withScope(SCOPE)
+                        .withScopes(SCOPES)
                         .withCallback(new AuthenticationCallback() {
                             @Override
                             public void onCancel() {
