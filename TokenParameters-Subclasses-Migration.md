@@ -2,7 +2,8 @@ In an effort to increase usability and consistency throughout the MSAL API, we'r
 
 # SignInParameters Class Builder
 
-The builder() class allows user to add 5 parameters to be used for signIn flow: activity, loginHint, scope, prompt, and callback. Note that scopes can be supplied either individually as String objexct through `withScope()`, or all at once as a List<String> object through `withScopes()`.
+The `builder()` class for the new `SignInParameters` allows user to add 5 parameters to be used for `signIn` flow: activity, loginHint, scope, prompt, and callback. Note that scopes can be supplied either individually as String objects through `withScope()`, or all at once as a List<String> object through `withScopes()`.
+
 ```java
 /**
  * Encapsulates the parameters for calling {@link SingleAccountPublicClientApplication#signIn(SignInParameters)}.
@@ -45,5 +46,24 @@ final SignInParameters signInParameters = SignInParameters.builder()
                         }).build();
 ```
 
-# New Overrides `PublicClientApplication` classes
+# Preferred Overrides in `PublicClientApplication` classes
 
+Below are the preferred `PublicClientApplication` method overrides moving forward, notice that other overrides of the same methods have been marked as deprecated.
+
+## `ISingleAccountPublicClientApplication`
+
+```java
+    /**
+     * Allows a user to sign in to your application with one of their accounts. This method may only
+     * be called once: once a user is signed in, they must first be signed out before another user
+     * may sign in. If you wish to prompt the existing user for credentials use
+     * {@link #signInAgain(SignInParameters)} or
+     * {@link #acquireToken(AcquireTokenParameters)}.
+     * <p>
+     * Note: The authority used to make the sign in request will be either the MSAL default: https://login.microsoftonline.com/common
+     * or the default authority specified by you in your configuration.
+     *
+     * @param signInParameters the {@link SignInParameters} containing the needed fields for signIn flow. Activity, scopes, and callback must be non-null. loginHint and prompt are nullable
+     */
+    void signIn(@NonNull final SignInParameters signInParameters);
+```
