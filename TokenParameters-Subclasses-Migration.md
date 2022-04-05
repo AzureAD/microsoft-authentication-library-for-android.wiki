@@ -26,6 +26,8 @@ final SignInParameters signInParameters = SignInParameters.builder()
         }).build();
 ```
 
+## `AcquireTokenParameters`
+
 Non-null: Scopes, Activity, Callback
 
 Nullable: Account, Authority, Authentication Scheme, Claims Request, Correlation Id, Fragment, Login Hint, Prompt, OtherScopesToAuthorize
@@ -58,6 +60,8 @@ final AcquireTokenParameters parameters = new AcquireTokenParameters.Builder()
             }
         }).build();
 ```
+
+## `AcquireTokenSilentParameters`
 
 Non-null: Scopes, Callback, Account
 
