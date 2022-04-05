@@ -26,24 +26,81 @@ The `builder()` class for the new `SignInParameters` allows user to add 5 parame
  *              If no argument is supplied the default behavior will be used (default is SELECT_ACCOUNT).
  */
 final SignInParameters signInParameters = SignInParameters.builder()
-                        .withActivity(ACTIVITY)
-                        .withLoginHint(LOGINHINT)
-                        .withScope(SCOPE)
-                        .withScopes(SCOPES)
-                        .withCallback(new AuthenticationCallback() {
-                            @Override
-                            public void onCancel() {
-                                // Handle the signIn flow being cancelled
-                            }
-                            @Override
-                            public void onSuccess(IAuthenticationResult authenticationResult) {
-                                // Handle successful signIn flow with authenticationResult returned
-                            }
-                            @Override
-                            public void onError(MsalException exception) {
-                                // Handle an exception being thrown during the signIn flow
-                            }
-                        }).build();
+        .withActivity(ACTIVITY)
+        .withLoginHint(LOGINHINT)
+        .withScope(SCOPE)
+        .withScopes(SCOPES)
+        .withCallback(new AuthenticationCallback() {
+            @Override
+            public void onCancel() {
+                // Handle the signIn flow being cancelled
+            }
+            @Override
+            public void onSuccess(IAuthenticationResult authenticationResult) {
+                // Handle successful signIn flow with authenticationResult returned
+            }
+            @Override
+            public void onError(MsalException exception) {
+                // Handle an exception being thrown during the signIn flow
+            }
+        }).build();
+```
+
+Non-null: Scopes, Activity, Callback
+Nullable: Account, Authority, Authentication Scheme, Claims Request, Correlation Id, Fragment, Login Hint, Prompt, OtherScopesToAuthorize
+
+```java
+final AcquireTokenParameters parameters = new AcquireTokenParameters.Builder()
+        .withScopes(SCOPES)
+        .startAuthorizationFromActivity(ACTIVITY)
+        .forAccount(ACCOUNT)
+        .fromAuthority(AUTHORITY)
+        .withAuthenticationScheme(SCHEME)
+        .withClaims(CLAIMS)
+        .withCorrelationId(CORRELATION_ID)
+        .withFragment(FRAGMENT)
+        .withLoginHint(LOGINHINT)
+        .withPrompt(PROMPT)
+        .withOtherScopesToAuthorize(OTHER_SCOPES)
+        .withCallback(new AuthenticationCallback() {
+            @Override
+            public void onCancel() {
+                // Handle the acquireToken flow being cancelled
+            }
+            @Override
+            public void onSuccess(IAuthenticationResult authenticationResult) {
+                // Handle successful acquireToken flow with authenticationResult returned
+            }
+            @Override
+            public void onError(MsalException exception) {
+                // Handle an exception being thrown during the acquireToken flow
+            }
+        }).build();
+```
+
+Non-null: Scopes, Callback, Account
+Nullable: Authority, Authentication Scheme, Claims Request, Correlation Id, Force Refresh
+
+```java
+final AcquireTokenSilentParameters silentParameters = new AcquireTokenSilentParameters.Builder()
+        .withScopes(SCOPES)
+        .forAccount(ACCOUNT)
+        .fromAuthority(AUTHORITY)
+        .withAuthenticationScheme(SCHEME)
+        .withClaims(CLAIMS)
+        .withCorrelationId(CORRELATION_ID)
+        .forceRefresh(false)
+        .withCallback(new SilentAuthenticationCallback() {
+            @Override
+            public void onSuccess(IAuthenticationResult authenticationResult) {
+                // Handle successful acquireTokenSilent flow with authenticationResult returned
+            }
+
+            @Override
+            public void onError(MsalException exception) {
+                // Handle an exception being thrown during the acquireTokenSilent flow
+            }
+        }).build();
 ```
 
 # Preferred Overrides in `PublicClientApplication` classes
