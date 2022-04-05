@@ -27,6 +27,7 @@ final SignInParameters signInParameters = SignInParameters.builder()
 ```
 
 Non-null: Scopes, Activity, Callback
+
 Nullable: Account, Authority, Authentication Scheme, Claims Request, Correlation Id, Fragment, Login Hint, Prompt, OtherScopesToAuthorize
 
 ```java
@@ -59,6 +60,7 @@ final AcquireTokenParameters parameters = new AcquireTokenParameters.Builder()
 ```
 
 Non-null: Scopes, Callback, Account
+
 Nullable: Authority, Authentication Scheme, Claims Request, Correlation Id, Force Refresh
 
 ```java
