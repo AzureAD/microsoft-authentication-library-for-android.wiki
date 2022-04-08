@@ -6,6 +6,23 @@ We've created a new `GlobalSettings` class, which allows developers to pass in a
 
 # 
 
+```java
+// Call the static loadGlobalConfigurationFile() methods to initialize global settings with a global configuration file
+GlobalSettings.loadGlobalConfigurationFile(getActivity().getApplicationContext(),
+        R.raw.global_config, new GlobalSettings.GlobalSettingsListener() {
+            @Override
+            public void onSuccess(@NonNull String message) {
+                // On success, the developer receives a message acknowledging successful global settings initializiation. 
+            
+            @Override
+            public void onError(@NonNull MsalException exception) {
+                // Developer receives an exception if something goes wrong while initializing global settings.
+                // This can be issues from the config file (not able to open, not found, etc.) or one of the
+                // two specified exception that are explained below.
+            }
+        });
+```
+
 
 # Exceptions
 
